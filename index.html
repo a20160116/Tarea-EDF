@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Infografía: Beneficios de la Actividad Física</title>
+    <style>
+      /* Estilos generales del cuerpo */
+      body {
+        font-family: "Arial", sans-serif;
+        background-color: #f0f4f8;
+        color: #333;
+        margin: 0;
+        padding: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+      }
+
+      /* Contenedor principal de la infografía */
+      .infographic {
+        width: 800px;
+        max-width: 95%;
+        background-color: #ffffff;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        padding: 30px;
+        border: 2px solid #ddd;
+      }
+
+      /* Encabezado con el título */
+      .header {
+        text-align: center;
+        border-bottom: 3px solid #4caf50;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+      }
+
+      .header h1 {
+        font-size: 3em;
+        color: #4caf50;
+        margin: 0;
+        font-weight: bold;
+      }
+
+      .header .intro {
+        font-size: 1.1em;
+        color: #555;
+        margin-top: 10px;
+      }
+
+      /* Contenedor para las secciones de beneficios */
+      .content-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        margin-top: 20px;
+      }
+
+      /* Estilo de cada tarjeta de sección */
+      .section {
+        background-color: #f9f9f9;
+        border-radius: 10px;
+        padding: 20px;
+        text-align: center;
+        border: 1px solid #e0e0e0;
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+
+      .section:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 12px 20px rgba(0, 0, 0, 0.12);
+      }
+
+      .section h2 {
+        font-size: 1.8em;
+        margin-top: 0;
+        color: #333;
+      }
+
+      .section .icon {
+        font-size: 4em;
+        margin-bottom: 15px;
+      }
+
+      /* Colores específicos para cada sección */
+      #cuerpo {
+        border-top: 5px solid #ff5722;
+      }
+      #cuerpo .icon {
+        color: #ff5722;
+      }
+
+      #mente {
+        border-top: 5px solid #2196f3;
+      }
+      #mente .icon {
+        color: #2196f3;
+      }
+
+      #social {
+        border-top: 5px solid #ffc107;
+      }
+      #social .icon {
+        color: #ffc107;
+      }
+
+      #calidad-vida {
+        border-top: 5px solid #9c27b0;
+      }
+      #calidad-vida .icon {
+        color: #9c27b0;
+      }
+
+      .section ul {
+        list-style: none;
+        padding: 0;
+        text-align: left;
+      }
+
+      .section ul li {
+        background: url("https://img.icons8.com/material-outlined/16/000000/checkmark--v2.png")
+          no-repeat left center;
+        padding-left: 25px;
+        margin-bottom: 10px;
+        font-size: 1em;
+        line-height: 1.5;
+      }
+
+      /* Pie de página con la llamada a la acción */
+      .footer {
+        text-align: center;
+        margin-top: 30px;
+        padding: 20px;
+        background-color: #4caf50;
+        color: #fff;
+        border-radius: 10px;
+      }
+
+      .footer h3 {
+        font-size: 1.8em;
+        margin: 0;
+        font-weight: bold;
+      }
+
+      /* Sección de fuentes */
+      .sources {
+        text-align: center;
+        margin-top: 20px;
+        font-size: 0.9em;
+        color: #777;
+      }
+      .sources p {
+        margin: 5px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="infographic">
+      <div class="header">
+        <h1>¡Muévete! Los Beneficios de la Actividad Física en tu Vida</h1>
+        <p class="intro">
+          La actividad física es una herramienta poderosa para mejorar tu salud
+          integral. Combinando textos, imágenes y datos, te mostramos por qué es
+          clave para tu bienestar físico, mental y social.
+        </p>
+      </div>
+
+      <div class="content-grid">
+        <div class="section" id="cuerpo">
+          <div class="icon">💪</div>
+          <h2>Cuerpo Fuerte</h2>
+          <ul>
+            <li>Mejora la salud cardiovascular.</li>
+            <li>Fortalece músculos y huesos.</li>
+            <li>Ayuda en el control de peso.</li>
+            <li>Aumenta la energía y resistencia.</li>
+          </ul>
+        </div>
+
+        <div class="section" id="mente">
+          <div class="icon">🧠</div>
+          <h2>Mente Sana</h2>
+          <ul>
+            <li>Reduce el estrés y la ansiedad.</li>
+            <li>Mejora el estado de ánimo.</li>
+            <li>Aumenta la autoestima.</li>
+            <li>Potencia la memoria y concentración.</li>
+          </ul>
+        </div>
+
+        <div class="section" id="social">
+          <div class="icon">🤝</div>
+          <h2>Conexión Social</h2>
+          <ul>
+            <li>Fomenta la interacción con otros.</li>
+            <li>Desarrolla el trabajo en equipo.</li>
+            <li>Crea oportunidades de liderazgo.</li>
+            <li>Fortalece lazos de amistad.</li>
+          </ul>
+        </div>
+
+        <div class="section" id="calidad-vida">
+          <div class="icon">🌟</div>
+          <h2>Mejor Calidad de Vida</h2>
+          <ul>
+            <li>Promueve un mejor sueño.</li>
+            <li>Aumenta la productividad diaria.</li>
+            <li>Previene enfermedades crónicas.</li>
+            <li>Incrementa la sensación de bienestar.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer">
+        <h3>¡Tu salud es tu mayor tesoro! ¡Empieza hoy!</h3>
+      </div>
+
+      <div class="sources">
+        <p><strong>Fuentes consultadas:</strong></p>
+        <p>
+          Organización Mundial de la Salud (OMS), artículos de nutrición y
+          deporte.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
